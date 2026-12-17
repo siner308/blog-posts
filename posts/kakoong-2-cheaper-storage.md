@@ -15,6 +15,7 @@ image: https://raw.githubusercontent.com/siner308/blog-posts/master/assets/kakoo
 
 - [위젯 화면을 서버가 그리게 만들기](https://blog.siner.io/2026/12/16/kakoong-1-server-driven-widget)
 - 가족 앨범을 더 싼 값에 제공하기 (이 글)
+- [25분 걸리던 검증을 10분으로 줄이기](https://blog.siner.io/2026/12/17/kakoong-3-fast-verify-deploy)
 
 # 서론
 
